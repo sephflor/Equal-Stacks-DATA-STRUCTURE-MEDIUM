@@ -1,1 +1,1 @@
-# Equal-Stacks-DATA-STRUCTURE-MEDIUM
+# Equal-Stacks-DATA-STRUCTURE-MEDIUM.This solution finds the maximum possible equal height of three stacks by calculating cumulative heights from the top down and then finding the largest common height among all three stacks by repeatedly removing cylinders from the tallest stack until all stacks have the same height or no common height exists.
